@@ -1,0 +1,126 @@
+year,title,artist,filename,duration_sec,tempo,rms_db,spectral_centroid,spectral_rolloff,zero_crossing_rate,spectral_bandwidth
+2000,Breathe,Faith Hill,Faith Hill - ＂Breathe＂ (Official Video).wav,249.9,137.2,-21.86,2121.0,4182.0,0.03928,3013.0
+2000,Smooth,Santana featuring Rob Thomas,Santana - Smooth (Official Video) ft. Rob Thomas.wav,256.1,114.8,-18.93,2766.0,5802.0,0.05492,3404.0
+2000,Maria Maria,Santana featuring The Product G&B,Santana - Maria Maria (Official Video) ft. The Product G&B.wav,261.0,98.7,-19.91,2039.0,4335.0,0.03483,2684.0
+2000,I Wanna Know,Joe,Joe - I Wanna Know (Official Video).wav,315.3,67.8,-23.08,2779.0,6310.0,0.05255,3374.0
+2000,Everything You Want,Vertical Horizon,Everything You Want.wav,257.1,93.8,-13.08,3003.0,6408.0,0.05679,3793.0
+2001,Hanging by a Moment,Lifehouse,Lifehouse - Hanging By A Moment.wav,218.3,125.0,-22.12,2948.0,6481.0,0.05663,3541.0
+2001,Fallin',Alicia Keys,Alicia Keys - Fallin' (Official HD Video).wav,206.9,95.3,-20.41,1846.0,3565.0,0.03804,2370.0
+2001,All for You,Janet Jackson,Janet Jackson - All For You.wav,275.1,112.5,-12.58,4608.0,9336.0,0.10533,4302.0
+2001,Drops of Jupiter (Tell Me),Train,Train - Drops Of Jupiter (Tell Me) (Official 4K Video).wav,256.5,160.7,-15.62,2444.0,5053.0,0.04756,3049.0
+2001,I'm Real(Murder Remix),Jennifer Lopez featuring Ja Rule,Jennifer Lopez - I'm Real (Remix) ft. Ja Rule.wav,245.8,84.0,-14.74,4306.0,9498.0,0.0705,4766.0
+2002,How You Remind Me,Nickelback,Nickelback - How You Remind Me [OFFICIAL VIDEO].wav,228.4,86.5,-14.12,3008.0,6205.0,0.06448,3328.0
+2002,Foolish,Ashanti,Ashanti - Foolish.wav,264.8,90.7,-16.21,3625.0,7839.0,0.0665,4092.0
+2002,Hot in Herre,Nelly,Nelly - Hot In Herre (Official Music Video).wav,245.0,106.1,-14.18,3325.0,6683.0,0.07303,3490.0
+2002,Dilemma,Nelly featuring Kelly Rowland,Nelly - Dilemma (Official Music Video) ft. Kelly Rowland.wav,280.8,84.0,-14.06,2770.0,5938.0,0.04607,3509.0
+2002,Wherever You Will Go,The Calling,The Calling - Wherever You Will Go (Official Video).wav,206.6,112.5,-13.91,3715.0,8343.0,0.07183,4117.0
+2003,In da Club,50 Cent,50 Cent - In Da Club (Official Music Video).wav,247.9,122.3,-17.34,2743.0,5407.0,0.05423,3225.0
+2003,Ignition (Remix),R. Kelly,R. Kelly - Ignition Remix (Official Music Video).wav,188.8,66.2,-15.32,3797.0,8299.0,0.06541,4082.0
+2003,Get Busy,Sean Paul,Sean Paul - Get Busy⧸Like Glue (Official Video).wav,265.0,100.4,-14.8,3477.0,7017.0,0.07457,4013.0
+2003,Crazy in Love,Beyoncé featuring Jay-Z,Beyoncé - Crazy In Love ft. JAY Z.wav,236.7,98.7,-16.2,3882.0,7828.0,0.08567,3809.0
+2003,When I'm Gone,3 Doors Down,3 Doors Down - When I'm Gone.wav,257.5,148.0,-11.24,2924.0,6372.0,0.04992,3527.0
+2004,Yeah!,Usher featuring Lil Jon and Ludacris,"Usher - Yeah! (Official Video) ft. Lil Jon, Ludacris.wav",252.9,104.2,-14.65,4065.0,8210.0,0.09657,3697.0
+2004,Burn,Usher,Usher - Burn (Official Video).wav,267.7,119.7,-20.2,3163.0,6440.0,0.06658,3245.0
+2004,If I Ain't Got You,Alicia Keys,Alicia Keys - If I Ain't Got You (Official HD Video).wav,209.6,117.2,-22.78,2310.0,4501.0,0.03856,3402.0
+2004,This Love,Maroon 5,Maroon 5 - This Love.wav,205.2,95.3,-11.43,2835.0,6083.0,0.05344,3502.0
+2004,The Way You Move,OutKast featuring Sleepy Brown,Outkast - The Way You Move (Official HD Video) ft. Sleepy Brown.wav,290.0,125.0,-19.08,2880.0,6167.0,0.06221,3155.0
+2005,We Belong Together,Mariah Carey,Mariah Carey - We Belong Together (Official Music Video).wav,202.8,140.6,-15.08,4237.0,8866.0,0.08805,4096.0
+2005,Hollaback Girl,Gwen Stefani,Gwen Stefani - Hollaback Girl (Official Music Video).wav,210.1,110.3,-11.04,2665.0,5513.0,0.05287,3180.0
+2005,Let Me Love You,Mario,Mario - Let Me Love You (Official Video).wav,266.2,125.0,-18.28,2695.0,5639.0,0.04636,3275.0
+2005,Since U Been Gone,Kelly Clarkson,Kelly Clarkson - Since U Been Gone (Official Video).wav,191.8,130.8,-25.2,2404.0,4876.0,0.04706,2817.0
+2005,"1, 2 Step",Ciara featuring Missy Elliott,"Ciara - 1, 2 Step (Official Video) ft. Missy Elliott.wav",204.4,112.5,-18.42,3882.0,8010.0,0.08841,3625.0
+2006,Bad Day,Daniel Powter,Daniel Powter - Bad Day (Official Music Video) [HD].wav,228.9,140.6,-14.82,2594.0,5148.0,0.05813,3062.0
+2006,Temperature,Sean Paul,Sean Paul - Temperature (Official Video).wav,216.9,125.0,-21.98,3366.0,6747.0,0.06818,3587.0
+2006,Promiscuous,Nelly Furtado featuring Timbaland,Nelly Furtado - Promiscuous (Official Music Video) ft. Timbaland.wav,242.7,225.0,-11.55,3161.0,6653.0,0.05857,3745.0
+2006,You're Beautiful,James Blunt,James Blunt - You're Beautiful (Official Music Video) [4K].wav,202.1,160.7,-13.94,2661.0,5794.0,0.03689,3827.0
+2006,Hips Don't Lie,Shakira featuring Wyclef Jean,Shakira - Hips Don't Lie (featuring Wyclef Jean) (Official 4K Video) ft. Wyclef Jean.wav,218.2,100.4,-16.24,3027.0,6095.0,0.06419,3310.0
+2007,Irreplaceable,Beyoncé,Beyoncé - Irreplaceable.wav,252.1,117.2,-16.16,3398.0,7335.0,0.06631,3752.0
+2007,Umbrella,Rihanna featuring Jay-Z,Rihanna - Umbrella (Orange Version) (Official Music Video) ft. JAŸ-Z.wav,254.1,86.5,-12.62,4909.0,10842.0,0.09799,5002.0
+2007,The Sweet Escape,Gwen Stefani featuring Akon,Gwen Stefani - The Sweet Escape ft. Akon.wav,246.3,119.7,-12.46,3631.0,7177.0,0.08608,3597.0
+2007,Big Girls Don't Cry,Fergie,Fergie - Big Girls Don't Cry (Personal) (Official Music Video).wav,307.0,112.5,-14.41,3356.0,7451.0,0.06207,3981.0
+2007,Buy U a Drank (Shawty Snappin'),T-Pain featuring Yung Joc,T-Pain - Buy U A Drank (Shawty Snappin') (Official HD Video) ft. Yung Joc.wav,230.3,160.7,-12.72,3896.0,8770.0,0.0605,4385.0
+2008,Low,Flo Rida featuring T-Pain,Flo Rida - Low (feat. T-Pain) [Official Video].wav,230.8,127.8,-15.54,2828.0,5876.0,0.04258,3499.0
+2008,Bleeding Love,Leona Lewis,Leona Lewis - Bleeding Love (Official Video).wav,262.8,104.2,-12.38,2344.0,4764.0,0.04614,2874.0
+2008,No One,Alicia Keys,Alicia Keys - No One (Official Music Video).wav,248.0,90.7,-13.35,2715.0,6044.0,0.03953,3756.0
+2008,Lollipop,Lil Wayne featuring Static Major,Lil Wayne - Lollipop (Official Music Video) ft. Static.wav,301.9,148.0,-16.12,2839.0,6231.0,0.04581,3458.0
+2008,Apologize,OneRepublic,Timbaland - Apologize ft. OneRepublic.wav,188.7,117.2,-13.33,3036.0,6454.0,0.05356,3567.0
+2009,Boom Boom Pow,The Black Eyed Peas,The Black Eyed Peas - Boom Boom Pow (Official Music Video).wav,209.3,130.8,-12.26,2736.0,5497.0,0.0494,3278.0
+2009,Poker Face,Lady Gaga,Lady Gaga - Poker Face (Official Music Video).wav,213.6,119.7,-11.61,2957.0,6253.0,0.05014,3677.0
+2009,Just Dance,Lady Gaga featuring Colby O'Donis,Lady Gaga - Just Dance (Official Music Video) ft. Colby O'Donis.wav,246.8,119.7,-12.64,3403.0,7222.0,0.06332,3866.0
+2009,I Gotta Feeling,The Black Eyed Peas,The Black Eyed Peas - I Gotta Feeling (Official Music Video).wav,291.4,127.8,-13.35,2796.0,5738.0,0.05186,3272.0
+2009,Love Story,Taylor Swift,Taylor Swift - Love Story.wav,236.5,119.7,-31.03,3453.0,7553.0,0.06951,4049.0
+2010,Tik Tok,Kesha,Ke$ha - TiK ToK (Official HD Video).wav,215.8,119.7,-12.45,3720.0,7741.0,0.07334,4126.0
+2010,Need You Now,Lady Antebellum,Lady Antebellum - Need You Now.wav,271.1,108.2,-13.04,2158.0,4370.0,0.04336,2776.0
+2010,"Hey, Soul Sister",Train,"Train - Hey, Soul Sister (Official Video).wav",217.4,97.0,-13.74,3212.0,7076.0,0.06884,3598.0
+2010,California Gurls,Katy Perry featuring Snoop Dogg,Katy Perry - California Gurls (Official Music Video) ft. Snoop Dogg.wav,233.9,125.0,-11.47,3837.0,8223.0,0.07134,4271.0
+2010,OMG,Usher featuring will.i.am,Usher - OMG ft. will.i.am.wav,281.9,130.8,-16.85,2577.0,5541.0,0.04586,3065.0
+2011,Rolling in the Deep,Adele,Adele - Rolling in the Deep (Official Music Video).wav,233.9,104.2,-20.71,2864.0,6307.0,0.04749,3632.0
+2011,Party Rock Anthem,LMFAO featuring Lauren Bennett and GoonRock,"LMFAO - Party Rock Anthem ft. Lauren Bennett, GoonRock.wav",375.5,130.8,-18.67,3511.0,7583.0,0.06302,3967.0
+2011,Firework,Katy Perry,Katy Perry - Firework (Official Music Video).wav,233.2,125.0,-13.32,3595.0,7717.0,0.06998,4007.0
+2011,E.T.,Katy Perry featuring Kanye West,Katy Perry - E.T. ft. Kanye West (Official Music Video).wav,301.6,152.0,-13.41,3143.0,6660.0,0.06097,3565.0
+2011,Give Me Everything,"Pitbull featuring Ne-Yo,Afrojack and Nayer","Pitbull - Give Me Everything ft. Ne-Yo, Afrojack, Nayer.wav",266.3,127.8,-22.45,3534.0,7500.0,0.06703,3957.0
+2012,Somebody That I Used to Know,Gotye featuring Kimbra,Gotye - Somebody That I Used To Know (feat. Kimbra) [Official Music Video].wav,243.9,127.8,-25.77,1681.0,3250.0,0.02934,2543.0
+2012,Call Me Maybe,Carly Rae Jepsen,Carly Rae Jepsen - Call Me Maybe.wav,199.4,119.7,-19.77,3607.0,7394.0,0.07199,3813.0
+2012,We Are Young,Fun featuring Janelle Monáe,Fun.： We Are Young ft. Janelle Monáe [OFFICIAL VIDEO].wav,252.2,92.2,-16.81,2339.0,4673.0,0.0439,2919.0
+2012,Payphone,Maroon 5 featuring Wiz Khalifa,Maroon 5 - Payphone ft. Wiz Khalifa (Explicit) (Official Music Video).wav,279.4,110.3,-22.45,3150.0,6736.0,0.05646,3729.0
+2012,Lights,Ellie Goulding,Ellie Goulding - Lights (Official Video).wav,213.7,119.7,-11.45,3053.0,6716.0,0.04974,3843.0
+2013,Thrift Shop,Macklemore & Ryan Lewis featuring Wanz,MACKLEMORE & RYAN LEWIS - THRIFT SHOP FEAT. WANZ (OFFICIAL VIDEO).wav,232.5,95.3,-13.58,3520.0,7077.0,0.0654,3770.0
+2013,Blurred Lines,Robin Thicke featuring T.I.andPharrell Williams,MACKLEMORE & RYAN LEWIS - THRIFT SHOP FEAT. WANZ (OFFICIAL VIDEO).wav,232.5,95.3,-13.58,3520.0,7077.0,0.0654,3770.0
+2013,Radioactive,Imagine Dragons,Imagine Dragons - Radioactive.wav,261.0,137.2,-21.65,2198.0,4409.0,0.04121,2904.0
+2013,Harlem Shake,Baauer,Baauer - Harlem Shake [Official Audio].wav,196.2,140.6,-12.47,3664.0,7689.0,0.05455,3864.0
+2013,Can't Hold Us,Macklemore & Ryan Lewis featuring Ray Dalton,MACKLEMORE & RYAN LEWIS - CAN'T HOLD US FEAT. RAY DALTON (OFFICIAL MUSIC VIDEO).wav,423.5,148.0,-14.19,2492.0,5056.0,0.0466,2956.0
+2014,Happy,Pharrell Williams,Pharrell Williams - Happy (Official Video).wav,240.6,160.7,-14.53,3829.0,8609.0,0.07073,4211.0
+2014,Dark Horse,Katy Perry featuring Juicy J,Katy Perry - Dark Horse ft. Juicy J.wav,225.0,130.8,-17.83,2571.0,5702.0,0.03999,3342.0
+2014,All of Me,John Legend,John Legend - All of Me (Official Video).wav,307.2,122.3,-15.82,1939.0,3867.0,0.03632,2582.0
+2014,Fancy,Iggy Azalea featuring Charli XCX,Iggy Azalea - Fancy ft. Charli XCX.wav,200.3,95.3,-12.16,3182.0,6158.0,0.07421,3128.0
+2014,Counting Stars,OneRepublic,OneRepublic - Counting Stars.wav,283.0,122.3,-18.12,3059.0,6554.0,0.05728,3581.0
+2015,Uptown Funk,Mark Ronson featuring Bruno Mars,Mark Ronson - Uptown Funk (Official Video) ft. Bruno Mars.wav,270.4,114.8,-14.99,3446.0,6799.0,0.07656,3672.0
+2015,Thinking Out Loud,Ed Sheeran,Ed Sheeran - Thinking Out Loud (Official Music Video).wav,289.1,156.2,-13.82,2371.0,4693.0,0.04494,3098.0
+2015,See You Again,Wiz Khalifa featuring Charlie Puth,Wiz Khalifa - See You Again ft. Charlie Puth [Official Video] Furious 7 Soundtrack.wav,237.4,160.7,-13.2,2100.0,4266.0,0.03476,2757.0
+2015,Trap Queen,Fetty Wap,Fetty Wap  - Trap Queen (Official Video) Prod. By Tony Fadd.wav,244.3,98.7,-17.8,3897.0,7852.0,0.09155,3582.0
+2015,Sugar,Maroon 5,Maroon 5 - Sugar (Official Music Video).wav,301.4,119.7,-13.5,2689.0,5549.0,0.05219,3274.0
+2016,Love Yourself,Justin Bieber,Justin Bieber - Love Yourself (PURPOSE ： The Movement).wav,272.2,97.0,-16.99,2672.0,5812.0,0.05355,3291.0
+2016,Sorry,Justin Bieber,Justin Bieber - Sorry (PURPOSE ： The Movement).wav,205.1,133.9,-10.65,2885.0,6609.0,0.04957,3542.0
+2016,One Dance,Drake featuring Wizkid and Kyla,Drake - One Dance (Lyrics) ft. Wizkid & Kyla.wav,174.9,137.2,-12.51,1853.0,3941.0,0.02815,2613.0
+2016,Work,Rihanna featuring Drake,Rihanna - Work (Explicit) ft. Drake.wav,454.1,181.5,-15.98,2288.0,4727.0,0.04003,2956.0
+2016,Stressed Out,Twenty One Pilots,twenty one pilots： Stressed Out [OFFICIAL VIDEO].wav,225.2,170.5,-12.37,3051.0,6467.0,0.0573,3408.0
+2017,Shape of You,Ed Sheeran,Ed Sheeran - Shape of You (Official Music Video).wav,263.2,130.8,-12.06,2630.0,5556.0,0.04803,3265.0
+2017,Despacito (Remix),Luis Fonsi and Daddy Yankee featuring Justin Bieber,"Luis Fonsi, Daddy Yankee - Despacito ft. Justin Bieber.wav",250.8,89.3,-18.12,3333.0,6958.0,0.06765,3581.0
+2017,That's What I Like,Bruno Mars,Bruno Mars - That’s What I Like [Official Music Video].wav,210.7,133.9,-12.73,3594.0,7557.0,0.06517,4013.0
+2017,Humble,Kendrick Lamar,Kendrick Lamar - HUMBLE..wav,183.6,148.0,-11.37,2725.0,5951.0,0.03626,3219.0
+2017,Something Just Like This,The Chainsmokers and Coldplay,The Chainsmokers & Coldplay - Something Just Like This (Official Lyric Video).wav,247.1,102.3,-13.0,2943.0,6446.0,0.04851,3551.0
+2018,God's Plan,Drake,Drake - God's Plan.wav,356.9,156.2,-16.68,2612.0,5247.0,0.05198,2911.0
+2018,Perfect,Ed Sheeran,Ed Sheeran - Perfect (Official Music Video).wav,281.8,95.3,-12.1,2586.0,5378.0,0.04705,3241.0
+2018,Meant to Be,Bebe Rexha featuring Florida Georgia Line,Bebe Rexha - Meant to Be (feat. Florida Georgia Line) [Official Music Video].wav,177.9,77.1,-14.24,3242.0,6856.0,0.06391,3607.0
+2018,Havana,Camila Cabello featuring Young Thug,Camila Cabello - Havana (Official Video) ft. Young Thug.wav,402.7,104.2,-17.53,2428.0,4986.0,0.04672,3166.0
+2018,Rockstar,Post Malone featuring 21 Savage,Post Malone - rockstar (Official Music Video) ft. 21 Savage.wav,241.9,160.7,-12.6,1748.0,3613.0,0.0262,2483.0
+2019,Old Town Road,Lil Nas X featuring Billy Ray Cyrus,Lil Nas X - Old Town Road (Official Video) ft. Billy Ray Cyrus.wav,157.2,137.2,-11.67,2903.0,5875.0,0.05327,3480.0
+2019,Sunflower,Post Malone and Swae Lee,"Post Malone, Swae Lee - Sunflower (Spider-Man： Into the Spider-Verse).wav",161.7,181.5,-12.26,2278.0,4704.0,0.04928,2810.0
+2019,Without Me,Halsey,Halsey - Without Me.wav,236.2,137.2,-14.36,2308.0,4953.0,0.03918,3063.0
+2019,Bad Guy,Billie Eilish,Billie Eilish - bad guy.wav,205.9,133.9,-16.79,2050.0,4020.0,0.03768,2698.0
+2019,Wow,Post Malone,Post Malone - ＂Wow.＂ (Official Music Video).wav,158.0,100.4,-9.81,1895.0,3709.0,0.02817,2756.0
+2020,Blinding Lights,The Weeknd,The Weeknd - Blinding Lights (Official Video).wav,262.5,85.2,-13.63,2219.0,4563.0,0.03912,2827.0
+2020,Circles,Post Malone,Post Malone - Circles.wav,226.3,119.7,-9.62,2242.0,4773.0,0.04038,3113.0
+2020,The Box,Roddy Ricch,Roddy Ricch - The Box [Official Music Video].wav,212.8,117.2,-13.28,2340.0,4742.0,0.04501,2784.0
+2020,Don't Start Now,Dua Lipa,Dua Lipa - Don't Start Now (Official Music Video).wav,181.1,125.0,-12.78,3288.0,7227.0,0.0617,3750.0
+2020,Rockstar,DaBaby featuring Roddy Ricch,DaBaby - Rockstar feat. Roddy Ricch [Official Music Video].wav,429.3,119.7,-12.77,2396.0,4856.0,0.04338,2972.0
+2021,Levitating,Dua Lipa,Dua Lipa - Levitating Featuring DaBaby (Official Music Video).wav,230.1,102.3,-11.06,3078.0,6596.0,0.05792,3518.0
+2021,Save Your Tears,The Weeknd and Ariana Gr and e,The Weeknd & Ariana Grande – Save Your Tears (Live on The 2021 iHeart Radio Music Awards).wav,179.9,117.2,-26.52,2905.0,6112.0,0.05615,3403.0
+2021,Blinding Lights,The Weeknd,The Weeknd - Blinding Lights (Official Video).wav,262.5,85.2,-13.63,2219.0,4563.0,0.03912,2827.0
+2021,Mood,24kGoldn featuring Iann Dior,24kGoldn - Mood (Official Video) ft. iann dior.wav,150.3,90.7,-14.33,2347.0,4900.0,0.03938,2924.0
+2021,Good 4 U,Olivia Rodrigo,Olivia Rodrigo - good 4 u (Official Video).wav,198.5,165.4,-19.76,2511.0,5178.0,0.0476,3017.0
+2022,Heat Waves,Glass Animals,Glass Animals - Heat Waves (Official Video).wav,235.0,160.7,-11.15,2313.0,4928.0,0.03853,3049.0
+2022,As It Was,Harry Styles,Harry Styles - As It Was (Official Video).wav,165.6,175.8,-9.28,2411.0,5254.0,0.04002,3354.0
+2022,Stay,The Kid Laroi and Justin Bieber,"The Kid LAROI, Justin Bieber - STAY (Official Video).wav",157.7,170.5,-13.27,2655.0,5652.0,0.04959,3100.0
+2022,Easy on Me,Adele,Adele - Easy On Me (Official Lyric Video).wav,225.7,140.6,-13.49,2108.0,4602.0,0.03586,2879.0
+2022,Shivers,Ed Sheeran,Ed Sheeran - Shivers [Official Video].wav,237.8,140.6,-10.73,3876.0,7902.0,0.08858,3811.0
+2023,Last Night,Morgan Wallen,Morgan Wallen - Last Night (One Record At A Time Sessions).wav,165.7,102.3,-14.7,3163.0,6429.0,0.06492,3685.0
+2023,Flowers,Miley Cyrus,Miley Cyrus - Flowers (Official Video).wav,201.5,117.2,-10.71,2264.0,4802.0,0.03827,3044.0
+2023,Kill Bill,SZA,SZA - Kill Bill (Official Audio).wav,155.5,89.3,-11.16,1994.0,3856.0,0.03582,2650.0
+2023,Anti-Hero,Taylor Swift,Taylor Swift - Anti-Hero (Official Music Video).wav,309.4,97.0,-20.24,2522.0,4973.0,0.04818,3123.0
+2023,Creepin',"Metro Boomin,the Weeknd and 21 Savage","Metro Boomin, The Weeknd, 21 Savage - Creepin' (Visualizer).wav",221.6,98.7,-10.77,2396.0,5384.0,0.03741,3143.0
+2024,Lose Control,Teddy Swims,Teddy Swims - Lose Control (The Village Sessions).wav,209.3,160.7,-10.05,2075.0,4199.0,0.03752,2812.0
+2024,A Bar Song (Tipsy),Shaboozey,Shaboozey - A Bar Song (Tipsy) [Official Visualizer].wav,173.3,160.7,-12.43,3008.0,6341.0,0.05394,3591.0
+2024,Beautiful Things,Benson Boone,Benson Boone - Beautiful Things (Official Music Video).wav,192.6,106.1,-14.78,2623.0,5429.0,0.0469,3363.0
+2024,I Had Some Help,Post Malone featuring Morgan Wallen,Post Malone - I Had Some Help (feat. Morgan Wallen) (Official Video).wav,201.1,127.8,-13.07,2767.0,6012.0,0.05081,3380.0
+2024,Lovin on Me,Jack Harlow,Jack Harlow - Lovin On Me [Official Music Video].wav,139.4,104.2,-8.92,3553.0,7595.0,0.0541,3950.0

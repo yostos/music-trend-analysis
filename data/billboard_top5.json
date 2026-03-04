@@ -1,0 +1,552 @@
+{
+  "2000": [
+    {
+      "title": "Breathe",
+      "artist": "Faith Hill"
+    },
+    {
+      "title": "Smooth",
+      "artist": "Santana featuring Rob Thomas"
+    },
+    {
+      "title": "Maria Maria",
+      "artist": "Santana featuring The Product G&B"
+    },
+    {
+      "title": "I Wanna Know",
+      "artist": "Joe"
+    },
+    {
+      "title": "Everything You Want",
+      "artist": "Vertical Horizon"
+    }
+  ],
+  "2001": [
+    {
+      "title": "Hanging by a Moment",
+      "artist": "Lifehouse"
+    },
+    {
+      "title": "Fallin'",
+      "artist": "Alicia Keys"
+    },
+    {
+      "title": "All for You",
+      "artist": "Janet Jackson"
+    },
+    {
+      "title": "Drops of Jupiter (Tell Me)",
+      "artist": "Train"
+    },
+    {
+      "title": "I'm Real(Murder Remix)",
+      "artist": "Jennifer Lopez featuring Ja Rule"
+    }
+  ],
+  "2002": [
+    {
+      "title": "How You Remind Me",
+      "artist": "Nickelback"
+    },
+    {
+      "title": "Foolish",
+      "artist": "Ashanti"
+    },
+    {
+      "title": "Hot in Herre",
+      "artist": "Nelly"
+    },
+    {
+      "title": "Dilemma",
+      "artist": "Nelly featuring Kelly Rowland"
+    },
+    {
+      "title": "Wherever You Will Go",
+      "artist": "The Calling"
+    }
+  ],
+  "2003": [
+    {
+      "title": "In da Club",
+      "artist": "50 Cent"
+    },
+    {
+      "title": "Ignition (Remix)",
+      "artist": "R. Kelly"
+    },
+    {
+      "title": "Get Busy",
+      "artist": "Sean Paul"
+    },
+    {
+      "title": "Crazy in Love",
+      "artist": "Beyoncé featuring Jay-Z"
+    },
+    {
+      "title": "When I'm Gone",
+      "artist": "3 Doors Down"
+    }
+  ],
+  "2004": [
+    {
+      "title": "Yeah!",
+      "artist": "Usher featuring Lil Jon and Ludacris"
+    },
+    {
+      "title": "Burn",
+      "artist": "Usher"
+    },
+    {
+      "title": "If I Ain't Got You",
+      "artist": "Alicia Keys"
+    },
+    {
+      "title": "This Love",
+      "artist": "Maroon 5"
+    },
+    {
+      "title": "The Way You Move",
+      "artist": "OutKast featuring Sleepy Brown"
+    }
+  ],
+  "2005": [
+    {
+      "title": "We Belong Together",
+      "artist": "Mariah Carey"
+    },
+    {
+      "title": "Hollaback Girl",
+      "artist": "Gwen Stefani"
+    },
+    {
+      "title": "Let Me Love You",
+      "artist": "Mario"
+    },
+    {
+      "title": "Since U Been Gone",
+      "artist": "Kelly Clarkson"
+    },
+    {
+      "title": "1, 2 Step",
+      "artist": "Ciara featuring Missy Elliott"
+    }
+  ],
+  "2006": [
+    {
+      "title": "Bad Day",
+      "artist": "Daniel Powter"
+    },
+    {
+      "title": "Temperature",
+      "artist": "Sean Paul"
+    },
+    {
+      "title": "Promiscuous",
+      "artist": "Nelly Furtado featuring Timbaland"
+    },
+    {
+      "title": "You're Beautiful",
+      "artist": "James Blunt"
+    },
+    {
+      "title": "Hips Don't Lie",
+      "artist": "Shakira featuring Wyclef Jean"
+    }
+  ],
+  "2007": [
+    {
+      "title": "Irreplaceable",
+      "artist": "Beyoncé"
+    },
+    {
+      "title": "Umbrella",
+      "artist": "Rihanna featuring Jay-Z"
+    },
+    {
+      "title": "The Sweet Escape",
+      "artist": "Gwen Stefani featuring Akon"
+    },
+    {
+      "title": "Big Girls Don't Cry",
+      "artist": "Fergie"
+    },
+    {
+      "title": "Buy U a Drank (Shawty Snappin')",
+      "artist": "T-Pain featuring Yung Joc"
+    }
+  ],
+  "2008": [
+    {
+      "title": "Low",
+      "artist": "Flo Rida featuring T-Pain"
+    },
+    {
+      "title": "Bleeding Love",
+      "artist": "Leona Lewis"
+    },
+    {
+      "title": "No One",
+      "artist": "Alicia Keys"
+    },
+    {
+      "title": "Lollipop",
+      "artist": "Lil Wayne featuring Static Major"
+    },
+    {
+      "title": "Apologize",
+      "artist": "OneRepublic"
+    }
+  ],
+  "2009": [
+    {
+      "title": "Boom Boom Pow",
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "title": "Poker Face",
+      "artist": "Lady Gaga"
+    },
+    {
+      "title": "Just Dance",
+      "artist": "Lady Gaga featuring Colby O'Donis"
+    },
+    {
+      "title": "I Gotta Feeling",
+      "artist": "The Black Eyed Peas"
+    },
+    {
+      "title": "Love Story",
+      "artist": "Taylor Swift"
+    }
+  ],
+  "2010": [
+    {
+      "title": "Tik Tok",
+      "artist": "Kesha"
+    },
+    {
+      "title": "Need You Now",
+      "artist": "Lady Antebellum"
+    },
+    {
+      "title": "Hey, Soul Sister",
+      "artist": "Train"
+    },
+    {
+      "title": "California Gurls",
+      "artist": "Katy Perry featuring Snoop Dogg"
+    },
+    {
+      "title": "OMG",
+      "artist": "Usher featuring will.i.am"
+    }
+  ],
+  "2011": [
+    {
+      "title": "Rolling in the Deep",
+      "artist": "Adele"
+    },
+    {
+      "title": "Party Rock Anthem",
+      "artist": "LMFAO featuring Lauren Bennett and GoonRock"
+    },
+    {
+      "title": "Firework",
+      "artist": "Katy Perry"
+    },
+    {
+      "title": "E.T.",
+      "artist": "Katy Perry featuring Kanye West"
+    },
+    {
+      "title": "Give Me Everything",
+      "artist": "Pitbull featuring Ne-Yo,Afrojack and Nayer"
+    }
+  ],
+  "2012": [
+    {
+      "title": "Somebody That I Used to Know",
+      "artist": "Gotye featuring Kimbra"
+    },
+    {
+      "title": "Call Me Maybe",
+      "artist": "Carly Rae Jepsen"
+    },
+    {
+      "title": "We Are Young",
+      "artist": "Fun featuring Janelle Monáe"
+    },
+    {
+      "title": "Payphone",
+      "artist": "Maroon 5 featuring Wiz Khalifa"
+    },
+    {
+      "title": "Lights",
+      "artist": "Ellie Goulding"
+    }
+  ],
+  "2013": [
+    {
+      "title": "Thrift Shop",
+      "artist": "Macklemore & Ryan Lewis featuring Wanz"
+    },
+    {
+      "title": "Blurred Lines",
+      "artist": "Robin Thicke featuring T.I.andPharrell Williams"
+    },
+    {
+      "title": "Radioactive",
+      "artist": "Imagine Dragons"
+    },
+    {
+      "title": "Harlem Shake",
+      "artist": "Baauer"
+    },
+    {
+      "title": "Can't Hold Us",
+      "artist": "Macklemore & Ryan Lewis featuring Ray Dalton"
+    }
+  ],
+  "2014": [
+    {
+      "title": "Happy",
+      "artist": "Pharrell Williams"
+    },
+    {
+      "title": "Dark Horse",
+      "artist": "Katy Perry featuring Juicy J"
+    },
+    {
+      "title": "All of Me",
+      "artist": "John Legend"
+    },
+    {
+      "title": "Fancy",
+      "artist": "Iggy Azalea featuring Charli XCX"
+    },
+    {
+      "title": "Counting Stars",
+      "artist": "OneRepublic"
+    }
+  ],
+  "2015": [
+    {
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson featuring Bruno Mars"
+    },
+    {
+      "title": "Thinking Out Loud",
+      "artist": "Ed Sheeran"
+    },
+    {
+      "title": "See You Again",
+      "artist": "Wiz Khalifa featuring Charlie Puth"
+    },
+    {
+      "title": "Trap Queen",
+      "artist": "Fetty Wap"
+    },
+    {
+      "title": "Sugar",
+      "artist": "Maroon 5"
+    }
+  ],
+  "2016": [
+    {
+      "title": "Love Yourself",
+      "artist": "Justin Bieber"
+    },
+    {
+      "title": "Sorry",
+      "artist": "Justin Bieber"
+    },
+    {
+      "title": "One Dance",
+      "artist": "Drake featuring Wizkid and Kyla"
+    },
+    {
+      "title": "Work",
+      "artist": "Rihanna featuring Drake"
+    },
+    {
+      "title": "Stressed Out",
+      "artist": "Twenty One Pilots"
+    }
+  ],
+  "2017": [
+    {
+      "title": "Shape of You",
+      "artist": "Ed Sheeran"
+    },
+    {
+      "title": "Despacito (Remix)",
+      "artist": "Luis Fonsi and Daddy Yankee featuring Justin Bieber"
+    },
+    {
+      "title": "That's What I Like",
+      "artist": "Bruno Mars"
+    },
+    {
+      "title": "Humble",
+      "artist": "Kendrick Lamar"
+    },
+    {
+      "title": "Something Just Like This",
+      "artist": "The Chainsmokers and Coldplay"
+    }
+  ],
+  "2018": [
+    {
+      "title": "God's Plan",
+      "artist": "Drake"
+    },
+    {
+      "title": "Perfect",
+      "artist": "Ed Sheeran"
+    },
+    {
+      "title": "Meant to Be",
+      "artist": "Bebe Rexha featuring Florida Georgia Line"
+    },
+    {
+      "title": "Havana",
+      "artist": "Camila Cabello featuring Young Thug"
+    },
+    {
+      "title": "Rockstar",
+      "artist": "Post Malone featuring 21 Savage"
+    }
+  ],
+  "2019": [
+    {
+      "title": "Old Town Road",
+      "artist": "Lil Nas X featuring Billy Ray Cyrus"
+    },
+    {
+      "title": "Sunflower",
+      "artist": "Post Malone and Swae Lee"
+    },
+    {
+      "title": "Without Me",
+      "artist": "Halsey"
+    },
+    {
+      "title": "Bad Guy",
+      "artist": "Billie Eilish"
+    },
+    {
+      "title": "Wow",
+      "artist": "Post Malone"
+    }
+  ],
+  "2020": [
+    {
+      "title": "Blinding Lights",
+      "artist": "The Weeknd"
+    },
+    {
+      "title": "Circles",
+      "artist": "Post Malone"
+    },
+    {
+      "title": "The Box",
+      "artist": "Roddy Ricch"
+    },
+    {
+      "title": "Don't Start Now",
+      "artist": "Dua Lipa"
+    },
+    {
+      "title": "Rockstar",
+      "artist": "DaBaby featuring Roddy Ricch"
+    }
+  ],
+  "2021": [
+    {
+      "title": "Levitating",
+      "artist": "Dua Lipa"
+    },
+    {
+      "title": "Save Your Tears",
+      "artist": "The Weeknd and Ariana Gr and e"
+    },
+    {
+      "title": "Blinding Lights",
+      "artist": "The Weeknd"
+    },
+    {
+      "title": "Mood",
+      "artist": "24kGoldn featuring Iann Dior"
+    },
+    {
+      "title": "Good 4 U",
+      "artist": "Olivia Rodrigo"
+    }
+  ],
+  "2022": [
+    {
+      "title": "Heat Waves",
+      "artist": "Glass Animals"
+    },
+    {
+      "title": "As It Was",
+      "artist": "Harry Styles"
+    },
+    {
+      "title": "Stay",
+      "artist": "The Kid Laroi and Justin Bieber"
+    },
+    {
+      "title": "Easy on Me",
+      "artist": "Adele"
+    },
+    {
+      "title": "Shivers",
+      "artist": "Ed Sheeran"
+    }
+  ],
+  "2023": [
+    {
+      "title": "Last Night",
+      "artist": "Morgan Wallen"
+    },
+    {
+      "title": "Flowers",
+      "artist": "Miley Cyrus"
+    },
+    {
+      "title": "Kill Bill",
+      "artist": "SZA"
+    },
+    {
+      "title": "Anti-Hero",
+      "artist": "Taylor Swift"
+    },
+    {
+      "title": "Creepin'",
+      "artist": "Metro Boomin,the Weeknd and 21 Savage"
+    }
+  ],
+  "2024": [
+    {
+      "title": "Lose Control",
+      "artist": "Teddy Swims"
+    },
+    {
+      "title": "A Bar Song (Tipsy)",
+      "artist": "Shaboozey"
+    },
+    {
+      "title": "Beautiful Things",
+      "artist": "Benson Boone"
+    },
+    {
+      "title": "I Had Some Help",
+      "artist": "Post Malone featuring Morgan Wallen"
+    },
+    {
+      "title": "Lovin on Me",
+      "artist": "Jack Harlow"
+    }
+  ]
+}
